@@ -1,0 +1,4037 @@
+[
+  {
+    "name": "Adhesive Band Material",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Required for low- and mid-tier medical crafting recipes."
+      }
+    ]
+  },
+  {
+    "name": "Adhesive Polymer",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Appears in crafting tables as material for bonding advanced components."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used for sticky charges, adhesive mines, and binding explosive containers."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Binding material used in assembling modular utility gear."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Binding material for assembling multi-material construction units."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used for assembling modular movement units and binding multi-material joint components."
+      }
+    ]
+  },
+  {
+    "name": "Advanced ARC Powercell",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Refines into ARC Powercells and is used for high-tier energy gear (Shield Recharger, Surge, etc.). ([Arc Raiders](https://arc-raiders.fandom.com/wiki/Items\"Items"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Needed in advanced weapon modules and high-tier gear fabrication."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Required for expedition modules and high-tier gear functionality."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "High-tier power source for strong defensive gear and expedition-related armor tech."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "High-end energy source required for expedition and utility systems."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "High-tier refiner input required for late-game energy modules and conversions."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for high-power weapons, special modules, and expedition builds."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Required for high-tier energy modules, expedition tech, and Refiner processes."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Electrical Components",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gear Bench level 3 and Utility Station level 3; high-tier electronic crafting. ([Arc Raiders](https://arc-raiders.fandom.com/wiki/Items\"Items"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for energy-based armor utilities and Gear Bench level 3."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Needed for high-tier Utility Station upgrades and advanced electronic modules."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for high-tier weapon electronics and module upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Mechanical Components",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 3 upgrade; also used for high-tier weapons. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Needed for late-game mechanical gear modules and Gunsmith level 3."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "High-tier mechanical crafting item; used for late-game upgrades."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Core part of Gunsmith level 3 and advanced weapon mechanisms."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 3 and advanced structural engineering tasks."
+      }
+    ]
+  },
+  {
+    "name": "Agave",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Classified as always sell; no workshop or quest requirement."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Sell",
+        "reason": "Classified as a sell-only consumable; no crafting or upgrade use."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Sell",
+        "reason": "Classified as a sell-only nature product; not used in upgrades or crafting."
+      }
+    ]
+  },
+  {
+    "name": "Agave Juice",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Quick-use drink; guides classify it as sell-only value item."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Sell",
+        "reason": "Drinkable item but provides no essential buffs; listed as sell-only in loot guides."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Sell",
+        "reason": "Consumable with no substantial effect; sell-only in loot guides."
+      }
+    ]
+  },
+  {
+    "name": "Air Freshener",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Trinket; always sell, no upgrade or quest usage."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Pure sell-value trinket; no secondary purpose."
+      }
+    ]
+  },
+  {
+    "name": "Alarm Clock",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Safe to sell or recycle; only yields Plastic Parts + Processor when recycled."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell or Recycle",
+        "reason": "Common trinket; only yields basic parts when recycled; no crafting or upgrade use."
+      }
+    ]
+  },
+  {
+    "name": "Alarm Clock (Quest Variant)",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Sometimes referenced in side-objective missions; normally pure trinket."
+      }
+    ]
+  },
+  {
+    "name": "Antiseptic",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Required for Medical Lab upgrades and used to craft healing items."
+      }
+    ]
+  },
+  {
+    "name": "Antiviral Compound",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Appears in advanced medical crafting; used for high-grade consumables."
+      }
+    ]
+  },
+  {
+    "name": "Any quest-flagged household trinket (e.g. Alarm Clock, Vase, Poster, etc.) — if quest-needed",
+    "sources": [
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep only while quest active, else Sell",
+        "reason": "Temporary use; after quest completion they remain as low-value items."
+      }
+    ]
+  },
+  {
+    "name": "Apricot",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle (after Scrappy 5)",
+        "reason": "Used only for early Scrappy upgrades; after level 5, treat as junk."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Keep until Scrappy upgrade, then Sell",
+        "reason": "Needed only for early Scrappy progression; junk afterwards."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep until Scrappy upgrade, then Sell",
+        "reason": "Used only in early Scrappy milestone requirements; junk afterwards."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy upgrade, then Sell",
+        "reason": "Used specifically to satisfy one of Scrappy’s early objectives."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until Scrappy milestone then Sell",
+        "reason": "Forage ingredient used in environmental progression tasks."
+      }
+    ]
+  },
+  {
+    "name": "ARC Alloy",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Needed for Medical Lab and Explosives Station level 1 upgrades and various advanced recipes. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Widely used base material in crafting defensive gear and station upgrades."
+      }
+    ]
+  },
+  {
+    "name": "ARC Circuitry",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Refiner upgrades and advanced gear bench level 2–3 recipes; core electronic project material. ([Arc Raiders](https://arc-raiders.fandom.com/wiki/Items\"Items"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for advanced electronic defense gear and Refiner upgrades."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Core electronic part required for Refiner and utility upgrades."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Key electronic substrate required in Refiner progression and advanced conversions."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in advanced weapon electronics and bench progression."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Fundamental electronic substrate for power distribution and Refiner upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Arc Coolant",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Converts into Chemicals but is not used directly in upgrades."
+      }
+    ]
+  },
+  {
+    "name": "ARC Coolant",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Always sell/recycle; mainly a source of Chemicals, not needed directly for upgrades."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle or Refine",
+        "reason": "Breaks into Chemicals; safe-to-refine chemical source."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Breaks into Chemicals; not used directly in upgrades."
+      }
+    ]
+  },
+  {
+    "name": "ARC Flex Rubber",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Always sell/recycle; only used as Rubber Parts source."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle or Refine",
+        "reason": "Breaks into Rubber Parts; feedstock only."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Recycle or Refine",
+        "reason": "Converts to Rubber Parts; salvage-only."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Converts into Rubber Parts; never needed as-is."
+      }
+    ]
+  },
+  {
+    "name": "ARC Fragment",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Fragmented ARC tech; often used in refining and advanced electronic/ARC-related projects."
+      }
+    ]
+  },
+  {
+    "name": "ARC Motion Core",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Refiner and Utility Station upgrades; key “keep” resource for projects and expeditions. ([Arc Raiders](https://arc-raiders.fandom.com/wiki/Items\"Items"
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Needed for Utility Station and Refiner upgrades; core part of utility tech progression."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Essential mechanical/electronic hybrid used for multiple station upgrades."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Core upgrade catalyst for the Refiner; required to unlock higher conversion tiers."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Needed for Refiner upgrades that unlock advanced weapon crafting."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Required for station upgrades enabling higher-tier power systems."
+      }
+    ]
+  },
+  {
+    "name": "ARC Oscillator",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Rare ARC-tech component used in high-tier electronic or energy-mod projects."
+      }
+    ]
+  },
+  {
+    "name": "ARC Performance Steel",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Always sell/recycle; only provides Metal Parts when broken down."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle or Refine",
+        "reason": "Breaks into Metal Parts; used only as salvage feedstock."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Recycle or Refine",
+        "reason": "Salvage steel; breaks into Metal Parts; not used directly."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Converts into Metal Parts; salvage-only."
+      }
+    ]
+  },
+  {
+    "name": "ARC Powercell",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Refiner level 1 and as base for Advanced ARC Powercell; used in energy-related gear. ([Arc Raiders](https://arc-raiders.fandom.com/wiki/Items\"Items"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Energy source used in weapon modules and utility gear."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Energy source for multiple expedition and utility builds."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Energy source used in defensive utilities, including shields and powered armor modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Base power component used in many utility builds."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Base energy component used in Refiner production chains and utility crafting."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Base energy unit for energy weapons and energy-based utilities."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Core power source used across Utility Station, Gear Bench, and energy-weapon systems."
+      }
+    ]
+  },
+  {
+    "name": "ARC Residue",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Material frequently associated with ARC-tech refinement or chemical processing."
+      }
+    ]
+  },
+  {
+    "name": "Arc Synthetic Resin",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Scrap material; breaks into Plastic Parts only; not used in upgrades."
+      }
+    ]
+  },
+  {
+    "name": "ARC Synthetic Resin",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Always sell/recycle; converts to Plastic Parts only."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle or Refine",
+        "reason": "Breaks down into Plastic Parts; no direct use except as feedstock."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Recycle or Refine",
+        "reason": "Breaks into Plastic Parts but unnecessary as a raw material."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Same as Resin; salvage-only."
+      }
+    ]
+  },
+  {
+    "name": "Arc Thermo Lining",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Scrap fabric component; no crafting relevance."
+      }
+    ]
+  },
+  {
+    "name": "ARC Thermo Lining",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle",
+        "reason": "Always sell/recycle; converts to Fabric only, no direct upgrade usage."
+      }
+    ]
+  },
+  {
+    "name": "Bastion Cell",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell or Recycle (after Gear Bench 3)",
+        "reason": "Needed only until Gear Bench is upgraded to level 3; junk afterward."
+      },
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Needed for Gear Bench level 3 upgrade and high-tier bench builds. ([VVN News](https://vintagevinylnews.com/arc-raiders-complete-item-guide/\"Arc Raiders Complete Item Guide: Keep, Sell, Scrap (2025)\"))"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Needed for Gear Bench level 3 upgrades that unlock improved armor modules."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for Gear Bench level 3; supports advanced weapon modules."
+      }
+    ]
+  },
+  {
+    "name": "Bastion Part",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Medical Lab level 3 upgrade and some high-tier armor/gear projects. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Used for high-tier medical/gear upgrades and occasionally combat gear."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Used in Medical Lab level 3 and certain high-tier armor or protection-gear builds."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in Medical Lab 3 and some armored weapon variants."
+      }
+    ]
+  },
+  {
+    "name": "Battery (Generic)",
+    "sources": [
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Repeatedly listed as an expedition keep-item; used broadly across utility and projects."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "General-use power supply for various utility builds and station tasks."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Broadly used in industrial and utility builds; keep until surplus is certain."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Universal power supply used in field tools, scanners, and utility builds."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Universal power unit used in utility devices, scanners, and expedition gear."
+      }
+    ]
+  },
+  {
+    "name": "Bio-Monitor Fragment",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Medical utility component used in scanning/health-monitor project items."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in med-tech utilities and health-monitoring project builds."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Required for analyzing hazards; used in bio-monitoring utilities."
+      }
+    ]
+  },
+  {
+    "name": "Bio-Tissue Sample",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep",
+        "reason": "Used in research-oriented quests and experimental med-tech steps."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in bio-upgrade experiments and hazard-response kits."
+      }
+    ]
+  },
+  {
+    "name": "Biofilm Sample",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Rare biological component used in experimental biotech recipes."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Acts as biological input in med-tech conversion chains."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in biotech utilities or bio-detection field equipment."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in bio-research crafting, contamination analysis, and med-tech utilities."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Supports environmental analysis gear and biological hazard identification."
+      }
+    ]
+  },
+  {
+    "name": "Blast Powder",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Base reagent used in mid-tier explosive crafting recipes."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Base explosive ingredient used in several throwable and charge recipes."
+      }
+    ]
+  },
+  {
+    "name": "Bloated Tuna Can",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Food junk; listed as safe-to-sell coin item."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Sell",
+        "reason": "Junk food item; no buffs or crafting relevance."
+      }
+    ]
+  },
+  {
+    "name": "Blood Sample",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Required for certain biotech crafting patterns and experimental healing utilities."
+      }
+    ]
+  },
+  {
+    "name": "Bombardier Cell",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3 according to upgrade breakdown; rare boss drop. ([VVN News](https://vintagevinylnews.com/arc-raiders-complete-item-guide/\"Arc Raiders Complete Item Guide: Keep, Sell, Scrap (2025)\"))"
+      }
+    ]
+  },
+  {
+    "name": "Breathtaking Snow Globe",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "High-value trinket; pure money item with no crafting role."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "High-value trinket; purpose is coin generation only."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "High-value lore collectible; no utility."
+      }
+    ]
+  },
+  {
+    "name": "Broken Flashlight",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Scrap-tier utility item; only yields minimal parts."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Sell",
+        "reason": "Scrap-tier loot; produces minor salvage materials only."
+      }
+    ]
+  },
+  {
+    "name": "Broken Household Trinkets (generic)",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Sell or Recycle",
+        "reason": "All broken household trinkets produce only salvage and never appear in crafting."
+      }
+    ]
+  },
+  {
+    "name": "Burnt Circuit Fuse",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Dead electronic component; yields minimal salvage only."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Dead electronic component; salvage-only; no crafting use."
+      }
+    ]
+  },
+  {
+    "name": "Busted Light Fixture",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Household scrap; not a usable Light Bulb."
+      }
+    ]
+  },
+  {
+    "name": "Charged Catalyst",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Used for higher-tier energy or ARC-infused crafting; do not discard."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "High-tier catalyst for advanced energy utilities and activated field gear."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "High-tier catalyst for active biological processes or hazard-trigger systems."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "High-tier catalyst used in energy-boosted kinetic mobility systems."
+      }
+    ]
+  },
+  {
+    "name": "Chemical Reagents",
+    "sources": [
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used in chemical grenades, incendiaries, and multi-effect combat consumables."
+      }
+    ]
+  },
+  {
+    "name": "Chemical Reagents (Generic)",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Core ingredient for all Medical Lab chemical recipes and upgrades."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Universal processing input for multiple craft trees."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Core ingredient for chemical hazard crafting, cleaning agents, and med-tech processes."
+      }
+    ]
+  },
+  {
+    "name": "Chemical Waste",
+    "sources": [
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Refine",
+        "reason": "Converts into Chemicals; necessary for explosive and medical crafting."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Refine",
+        "reason": "Breaks down into Chemicals; used as base for hazard cleanup resources."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Refine",
+        "reason": "Produces Chemicals; used in explosives and medical lab crafting."
+      }
+    ]
+  },
+  {
+    "name": "Chemicals",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Core ingredient for Medical Lab and Explosives Station level 1 and for many medical/explosive recipes. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      }
+    ]
+  },
+  {
+    "name": "Coffee Pot",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Kitchen trinket; safe to sell for coins."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Household trinket; categorized as sell-only in loot guides."
+      }
+    ]
+  },
+  {
+    "name": "Conductive Mesh",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Used in certain energy or shield-based module crafting paths."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in shield modules, electrical-field utilities, and insulation crafting."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Needed for energy-based weapon systems or shielded weapon casings."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Required for safe energy transfer in shield modules and electrified equipment."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required in electrically sensitive structural components."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used in electrically assisted mobility systems or powered exo-movement tech."
+      }
+    ]
+  },
+  {
+    "name": "Containment Gel",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Biotechnology ingredient tied to Medical Lab late-tier recipes."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Applied in biological containment tool"
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Appears in hazard containment utilities and biotech kit builds."
+      }
+    ]
+  },
+  {
+    "name": "Contaminated Soil Sample",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Used in bio-research quests and certain lab experiments."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Used in certain bio-processing steps or research craft."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Appears in contamination research steps and environmental lab tasks."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Used in environmental scanning missions, contamination assessments."
+      }
+    ]
+  },
+  {
+    "name": "Cooling Coil",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Industrial scrap component; not needed for any upgrade path."
+      }
+    ]
+  },
+  {
+    "name": "Cooling Fan",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Used in energy weapon cooling systems within project crafting."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Used in energy-related project assemblies and expedition-grade cooling systems."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Component used for cooling-based armor utilities and project gear."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Needed for projects involving cooling systems for electronics and energy gear."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in cooling utilities, heat-dissipation modules, and energy-system management."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Supports heat dissipation in energy systems, preventing overloads."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Integrated into structural assemblies with heat-producing components."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Supports heat management in environmental devices and expedition gear."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Provides thermal management in mobility systems that generate heat."
+      }
+    ]
+  },
+  {
+    "name": "Cooling Oil",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle",
+        "reason": "Breaks into base materials; no known recipe integration."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle",
+        "reason": "Only yields minor components; no dedicated crafting use beyond salvage."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Minor scrap component; provides low-value salvage only."
+      }
+    ]
+  },
+  {
+    "name": "Cracked Bioscanner",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Needed for Medical Lab level 2 and 3 upgrades. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required for Medical upgrades but also used to assemble certain targeting devices."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for Medical Lab progression and used in bio-readout or hazard-detection gear."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Used in Medical Lab upgrades and some utility scanning devices."
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Required for Medical Lab level 2 and 3; used in biotech crafting."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Supports bio-energy interface modules in Medical and Utility systems."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Critical for Medical Lab tier upgrades and scanning-based hazard utilities."
+      }
+    ]
+  },
+  {
+    "name": "Cracked Housing Plate",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Damaged structural scrap; only yields base materials."
+      }
+    ]
+  },
+  {
+    "name": "Crude Explosives",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Required for Explosives Station upgrades and for crafting explosive utility items."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Core component for crafting grenades, mines, and explosive utilities; also needed for Explosives Station upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Crumpled Tin Sheet",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Converts into Metal Parts; never needed directly."
+      }
+    ]
+  },
+  {
+    "name": "Cryo-Foam Residue",
+    "sources": [
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep (if experimenting), else Recycle",
+        "reason": "Rare utility chem sometimes referenced for cryo-based ordnance; unclear crafting value."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep or Recycle",
+        "reason": "Rare chem; sometimes appears in cryo-hazard recipes; uncertain value—keep if unsure."
+      }
+    ]
+  },
+  {
+    "name": "Damaged Ceramic Dish",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle or Sell",
+        "reason": "Junk household debris; not part of collectibles."
+      }
+    ]
+  },
+  {
+    "name": "Damaged Heat Sink",
+    "sources": [
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Needed for Utility Station level 2; tied to overheating-resistant armor systems."
+      }
+    ]
+  },
+  {
+    "name": "Damaged Rocketeer Driver",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Recycle",
+        "reason": "Damaged units do not contribute to crafting; pure scrap."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle",
+        "reason": "Damaged variants do not participate in crafting schemas."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Recycle",
+        "reason": "Damaged variants have no crafting use; safe scrap."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Damaged ARC parts have no crafting use."
+      }
+    ]
+  },
+  {
+    "name": "Damaged Storage Chip",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Corrupted electronics; salvage-only."
+      }
+    ]
+  },
+  {
+    "name": "Dampened Heat Sink",
+    "sources": [
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Required for Utility Station level 2; used for heat-regulated utility builds."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Needed for Utility Station level 2; part of mechanical heat management builds."
+      }
+    ]
+  },
+  {
+    "name": "Dartboard",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Decorative trinket; safe to sell, no recipes."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Decorative item; no crafting or quest integration."
+      }
+    ]
+  },
+  {
+    "name": "Dented Metal Casing",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Junk casing; low salvage yield."
+      }
+    ]
+  },
+  {
+    "name": "Detonator Housing",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Component required for assembling higher-tier explosive devices."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Integrated in advanced explosives and expedition shock/charge systems."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Required for assembling functional explosive devices and triggered charges."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for crafted explosive ammunition and triggered weapon systems."
+      }
+    ]
+  },
+  {
+    "name": "Dirty Cloth Rag",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Converts to Fabric; inferior to Durable Cloth; not used directly."
+      }
+    ]
+  },
+  {
+    "name": "Discharged Power Node",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Non-functional energy component; has no use before/after recycling."
+      }
+    ]
+  },
+  {
+    "name": "Dried Circuit Board",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Recycle or Sell",
+        "reason": "Lower-tier electronic scrap; very rarely required and generally salvage-value only."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle",
+        "reason": "Low-value electronic scrap; breaks into small Electronic Components."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Low-tier scrap electronics; yields minimal Electrical Components."
+      }
+    ]
+  },
+  {
+    "name": "Dry Plant Matter",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Recycle",
+        "reason": "Breaks down into base materials; no crafting recipes require it."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Recycle or Refine",
+        "reason": "Low-tier environmental scrap; rarely used in hazard recipes unless refined."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Low-value bio-scrap; only used as minor input when refined."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Recycle or Refine",
+        "reason": "Only used as minor material in nature interaction; mostly salvage."
+      }
+    ]
+  },
+  {
+    "name": "Durable Cloth",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Medical Lab upgrades (levels 1–2) and various gear crafting; repeatedly listed as “keep” material. ([VVN News](https://vintagevinylnews.com/arc-raiders-complete-item-guide/\"Arc Raiders Complete Item Guide: Keep, Sell, Scrap (2025)\"))"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for Medical Lab upgrades and used in wearable gear/armor crafting."
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Needed for Medical Lab upgrades and medical-gear crafting."
+      }
+    ]
+  },
+  {
+    "name": "Electrical Components",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Gunsmith level 2, Gear Bench and Medical Lab upgrades and many utility/med tech builds. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required in weapon upgrades and crafting of energy-based gear modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Required for multiple utility-station upgrades and used widely in electronic crafts."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for energy weapons and electronic weapon modules."
+      }
+    ]
+  },
+  {
+    "name": "Electrostatic Mesh",
+    "sources": [
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Component for electrical protection gear and static-discharge utilities."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in weapons requiring electric insulation or shock-based effects."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Used for crafting electrical insulation layers or electric-field utilities."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Supports insulation and grounding in station or equipment builds."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Supports insulation and grounding for electrically driven movement components."
+      }
+    ]
+  },
+  {
+    "name": "Empty Food Can",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Common trash item; minimal material recovery."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Junk container; provides only small amounts of base materials."
+      }
+    ]
+  },
+  {
+    "name": "Empty Wine Bottle",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after related quest)",
+        "reason": "Quest-limited item; safe to sell after completion."
+      },
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep until relevant quest, then Sell",
+        "reason": "Quest-specific item; safe to discard afterward."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Keep until quest, then Sell",
+        "reason": "Used in a one-time quest scenario; sell-only afterward."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Required for a one-off quest interaction; worthless afterwards."
+      }
+    ]
+  },
+  {
+    "name": "Exodus Module",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Expedition drop; used in the strongest end-tier modules/projects, including combat tech."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "High-tier expedition component; used in top-end project crafting and late-game utility upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Expedition Log Page",
+    "sources": [
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Required for certain exploration/lore missions."
+      }
+    ]
+  },
+  {
+    "name": "Expedition Log Page\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until quest completes",
+        "reason": "Used for optional lore missions; collectible until delivered."
+      }
+    ]
+  },
+  {
+    "name": "Expired Pasta",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Food junk; safe to sell once looted."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Sell",
+        "reason": "No use besides minor healing; best sold immediately."
+      }
+    ]
+  },
+  {
+    "name": "Fabric",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Gear Bench and Medical Lab level 1 upgrades and some armor-related items. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in Medical upgrades, armor crafting, and early reinforcement projects."
+      }
+    ]
+  },
+  {
+    "name": "Fabric Scraps",
+    "sources": [
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Refine",
+        "reason": "Converts into Fabric; needed for bench upgrades and medical crafting."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Refine",
+        "reason": "Produces Fabric; required for Medical and armor crafting."
+      }
+    ]
+  },
+  {
+    "name": "Faded Photograph",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Low-value trinket; sell-only."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Junk sentimental item; no upgrade or quest usage."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Pure lore collectible; no crafting or upgrade interactions."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Sell",
+        "reason": "Environmental collectible; interacts with world lore only."
+      }
+    ]
+  },
+  {
+    "name": "Fault Report Sheet\\*",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until used",
+        "reason": "Found in some mission structures; used to progress scripted objectives."
+      }
+    ]
+  },
+  {
+    "name": "Faulty Servo",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Recycle",
+        "reason": "Damaged mechanical actuator with no known upgrade purpose."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Mechanical scrap from ARC units; no crafting relevance."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Mechanical scrap with no documented use in upgrades or recipes."
+      }
+    ]
+  },
+  {
+    "name": "Fertilizer",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after related quest)",
+        "reason": "Quest-limited; sell once quest is done."
+      },
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep until relevant quest, then Sell",
+        "reason": "Utility/quest item; no long-term crafting value."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Keep until quest, then Sell",
+        "reason": "Quest-limited use; no crafting relevance."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Quest-limited item; no crafting or upgrade relevance."
+      }
+    ]
+  },
+  {
+    "name": "Film Reel",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Movie Night quest)",
+        "reason": "Needed once for a quest; afterward safe to sell."
+      },
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep until related quest is done, then Sell",
+        "reason": "Needed for a specific “Movie Night” quest; becomes junk afterward."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Keep until quest, then Sell",
+        "reason": "Required once for a quest (Movie Night); junk afterward."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Required for the “Movie Night” quest; no crafting use afterwards."
+      }
+    ]
+  },
+  {
+    "name": "Fine Wristwatch",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "High-value trinket; no crafting or upgrade use."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "High-value luxury trinket; never used in crafting."
+      }
+    ]
+  },
+  {
+    "name": "Fireball Burner",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "High-value component for Utility Station upgrades; also appears in fire-based special item crafting."
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Integrated into certain fire-based or energy-based weapon utilities."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Required for advanced utility upgrades and some expedition-ready weapon utilities."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Used in certain heat-based or flame-resistant utility gear modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Needed for Utility Station upgrades; also used in fire/thermal utility modules."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Required for Utility Station upgrades; thermal industrial component."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Integrated into flame-based or heat-based weapons/utility consumables."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Component for flame-based field utilities and thermal project builds."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Appears in flame-based weapon utilities and energy-heat weapon modules."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Integrated into high-heat energy emitters and thermal utility builds."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used for construction tasks requiring thermal modification or industrial heat."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used in propulsion or heat-assisted movement equipment for specific utility builds."
+      }
+    ]
+  },
+  {
+    "name": "Fractured Plastic Panel",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Broken industrial scrap; salvage-only."
+      }
+    ]
+  },
+  {
+    "name": "Fried Motherboard",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required for Utility Station upgrades; appears in advanced electronic weapon parts."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for Utility Station upgrades; integrated into complex electronic armor modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Required for Utility Station level 3; used in advanced circuitry crafting."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Necessary for Utility Station level 3; used in advanced energy-circuit builds."
+      }
+    ]
+  },
+  {
+    "name": "Fungal Remnants",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle or Keep (bio-experiment)",
+        "reason": "Extremely rare reports suggest niche biotech use; otherwise scrap."
+      }
+    ]
+  },
+  {
+    "name": "Fuse Wire",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Required for multiple explosive recipes and station tasks."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Used in explosive charges and certain repair/crafting tasks."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Necessary for timed explosives, improvised charges, and triggered combat utilities."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in explosive ordnance and specialty ammunition."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Integrated into triggering/latching systems in kinetic or mechanical mobility devices."
+      }
+    ]
+  },
+  {
+    "name": "Gritty Soil Clump",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle or Discard",
+        "reason": "Appears in environmental loot; useless outside of minor salvage."
+      }
+    ]
+  },
+  {
+    "name": "Handwritten Map Scrap",
+    "sources": [
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until used",
+        "reason": "Supports navigation/landmark-based quest steps."
+      }
+    ]
+  },
+  {
+    "name": "Handwritten Map Scrap\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until quest concludes",
+        "reason": "Used for exploration-type quests; not useful beyond that."
+      }
+    ]
+  },
+  {
+    "name": "Hardened Bark",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Sometimes appears in armor-material recipes; keep until confirmed unnecessary."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Occasional use in reinforcement or nature-interaction crafting."
+      }
+    ]
+  },
+  {
+    "name": "Hardened Plating",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Sometimes used in armor/defense crafting; rare enough to justify holding."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Required for reinforced gear shells and durability upgrades."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required in armor reinforcement and heavy structural tasks."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Sometimes used to reinforce parts of mobility gear subjected to impact."
+      }
+    ]
+  },
+  {
+    "name": "Heat-Resistant Plating",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Used for crafting protective gear or utility modules exposed to thermal damage."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in thermal-protection modules and movement gear exposed to heat."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in weapons that generate heat or require thermal protection."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in structures exposed to high heat or equipment requiring thermal shielding."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Protects mobility modules exposed to high-heat terrain or overworked engines."
+      }
+    ]
+  },
+  {
+    "name": "Hornet Driver",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Gear Bench level 2 upgrade and appears as quest/keep item in guides. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Needed for Gear Bench level 2 upgrades and appears in weapon/quest tasks."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for Gear Bench level 2; used in weapon frames and progression."
+      }
+    ]
+  },
+  {
+    "name": "Humidifier",
+    "sources": [
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Another expedition-tagged utility component with project crafting value."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Appears in expedition / project utility lists; serves as a utility-component placeholder."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Listed in expedition power-related tasks; environmental conditioning for sensitive power gear."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Appears in expedition environmental-control lists; used in environmental conditioning equipment."
+      }
+    ]
+  },
+  {
+    "name": "Improvised Charge Frame",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Found in mid-game expedition rewards; forms the base of craftable explosive charges."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Structural base for building custom explosive charges."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in constructing explosive weapon components or charge-based launchers."
+      }
+    ]
+  },
+  {
+    "name": "Industrial Battery",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gear Bench and Gunsmith level 3 upgrades and other powered gear recipes. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Power source for certain armor or utility modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Higher-grade power component used in bench and utility upgrades."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Required in Gear Bench and Gunsmith high-tier upgrades; powered-component crafting."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Supplies power to utility modules and is required for multiple station upgrades."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Used for Gear Bench and Gunsmith upgrades; also powers heavy-duty gear modules."
+      }
+    ]
+  },
+  {
+    "name": "Industrial Magnet",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Industrial scrap; not used in crafting or station upgrades."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Sell",
+        "reason": "Pure scrap; appears only as salvage value."
+      }
+    ]
+  },
+  {
+    "name": "Inert Catalyst",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Appears in crafting references as a stabilizer for chemical/electronic hybrid items."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in basic chemical utility crafting; sometimes needed in refining steps."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in preparation of neutral bio-chemical reactions and safe handling materials."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used when crafting stabilizing agents for motor-assisted movement tech."
+      }
+    ]
+  },
+  {
+    "name": "Laboratory Reagents",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "High-tier chemical component used in advanced explosive and medical crafting."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Essential for high-tier Medical Lab projects and some expedition-specific schematics."
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "High-tier biotech component used in Medical Lab level 3 and advanced healing utilities."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "High-tier conversion input for Medical Lab and chemical refinement processes."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "High-tier ingredient used in advanced chemical explosives and status-effect ordnance."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "High-tier component for biohazard processing and Medical Lab tier 3."
+      }
+    ]
+  },
+  {
+    "name": "Leaked Coolant Gel",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Recycle",
+        "reason": "Scrap chemical substance not used in crafting; safe to break down."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Chemical scrap with no known recipes; safe to reduce."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Chemical scrap not referenced in any crafting path."
+      }
+    ]
+  },
+  {
+    "name": "Leaper Pulse Unit",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required for Utility Station level 3; used in combat-tech builds."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Required for Utility Station level 3; also appears in expedition item lists."
+      }
+    ]
+  },
+  {
+    "name": "Lemon",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Scrappy milestones)",
+        "reason": "Nature food; sell once associated Scrappy upgrade is done."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Nature consumable; used only for Scrappy upgrades."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Nature consumable; needed only for Scrappy progression."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until Scrappy milestone then Sell",
+        "reason": "Same nature-based milestone requirement."
+      }
+    ]
+  },
+  {
+    "name": "Lemon (Quest Variant)",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Used only for Scrappy progression milestones; never required again."
+      }
+    ]
+  },
+  {
+    "name": "Light Bulb",
+    "sources": [
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Listed as “keep for expedition” resource; included in utility crafting and mission tech."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Listed in expedition utility lists; occasionally used in low-level electronic projects."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Used in navigation lights, indicator modules, and low-tier electrical utilities."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in infrastructure lighting or indicator systems in structural modules."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Common requirement for environmental lighting modules and exploration equipment."
+      }
+    ]
+  },
+  {
+    "name": "Lucky Token / Memory Trinket\\*",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep",
+        "reason": "Some quests require collectible trinkets; items classified as “Memory” or “Lucky” types are often needed temporarily."
+      }
+    ]
+  },
+  {
+    "name": "Lucky Token\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Sometimes referenced in side-quests; becomes junk afterward."
+      }
+    ]
+  },
+  {
+    "name": "Magnetic Accelerator",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "High-tier component for late-game combat gear and expedition weapons."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Required in advanced project builds and expedition tech; extremely rare."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Used in advanced kinetic or movement-enhancing gear systems."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Used in high-tier project and expedition utility gear."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Integrated into movement-enhancement utilities and high-tier expedition tech."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used for high-tier kinetic weapons or experimental projectile systems."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Critical component for kinetic energy systems and advanced projectile generators."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "High-tier kinetic component used for momentum systems, boosters, or propulsion-type modules."
+      }
+    ]
+  },
+  {
+    "name": "Magnetic Accelerator (Structural Use)",
+    "sources": [
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Sometimes integrated into structural frameworks for kinetic assemblies."
+      }
+    ]
+  },
+  {
+    "name": "Mechanical Components",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Needed for Gunsmith level 2 upgrade and other mechanical weapon crafts. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Used in assembly of firearm-related systems and Gunsmith upgrades."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Required for Gunsmith upgrades and mechanical crafting."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Needed for weapon mechanics and Gunsmith upgrades."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Critical construction material for mechanical assemblies and mid-tier upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Med-Tech Research Sample",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep",
+        "reason": "Appears in medical-related questlines; deliverable for biotech missions."
+      }
+    ]
+  },
+  {
+    "name": "Medical Vial",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Used in crafting med-tech and advanced healing consumables."
+      }
+    ]
+  },
+  {
+    "name": "Melted Polymer Chunk",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Junk polymer; only salvage value, no crafting."
+      }
+    ]
+  },
+  {
+    "name": "Memory Trinket\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until used, then Sell",
+        "reason": "Narrative-object type used in some NPC emotional arcs."
+      }
+    ]
+  },
+  {
+    "name": "Metal Parts",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Core basic material; required for multiple workshop upgrades (Gunsmith, Gear Bench, Refiner) and weapon frames. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Core material required for nearly every station upgrade (Gunsmith, Refiner, Gear Bench)."
+      }
+    ]
+  },
+  {
+    "name": "Metal Scraps",
+    "sources": [
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Refine",
+        "reason": "Converts into Metal Parts; used as basic feedstock material."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Refine",
+        "reason": "Breaks into Metal Parts; essential feedstock for early upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Metal Scraps (Generic)",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle",
+        "reason": "Converts into Metal Parts; used as raw salvage only."
+      }
+    ]
+  },
+  {
+    "name": "Metal Shards",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep or Refine",
+        "reason": "Used as filler/shrapnel material in some explosive crafting; otherwise safe to refine for parts."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used as fragmentation filler in some crafted explosives; otherwise safe to refine."
+      }
+    ]
+  },
+  {
+    "name": "Micro Capacitor",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Used in energy-based crafting circuits; required for certain modules."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Required for energy-based utilities and power-distribution modules."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Energy storage component used in electronic and energy-weapon builds."
+      }
+    ]
+  },
+  {
+    "name": "Motor",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3; used in some powered combat equipment."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Needed for Refiner level 3 and appears in high-grade project utilities."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Needed for Refiner 3 and certain movement/utility gear systems requiring mechanical assist."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3 and integrated into certain powered utility devices."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3 and appears in project/expedition builds."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3; acts as mechanical driver component in conversions."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Needed for Refiner 3 and integrated into mechanical utility devices."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Drives mechanical power systems in certain utilities and Refiner tier 3."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required for mechanical lifting/drive assemblies and Refiner tier 3 upgrades."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Core mechanical driver for Refiner level 3 and used in movement-assist utility gear."
+      }
+    ]
+  },
+  {
+    "name": "Mushroom",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Scrappy milestones)",
+        "reason": "Nature food; stash only until Scrappy upgrade requirement met."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Food item used early for Scrappy; disposable later."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Appears only in early Scrappy upgrade needs."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until Scrappy milestone then Sell",
+        "reason": "Environmental food/forage resource required early-game."
+      }
+    ]
+  },
+  {
+    "name": "Mushroom (Quest Variant)",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Another milestone-only quest ingredient."
+      }
+    ]
+  },
+  {
+    "name": "Music Album",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Collectible-type trinket; only coin value."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Collectible; pure sell value."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Flavor collectible; no gameplay relevance."
+      }
+    ]
+  },
+  {
+    "name": "Music Box",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Valuable trinket; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Valuable trinket; coin-only item."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Lore-heavy household item; no gameplay integration."
+      }
+    ]
+  },
+  {
+    "name": "Natural Fiber Bundle",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Used in early crafting for cloth-based materials before station upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Obsolete Transmitter Coil",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Outdated ARC-era component with no crafting path."
+      }
+    ]
+  },
+  {
+    "name": "Old-School Photograph",
+    "sources": [
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until used",
+        "reason": "Occasionally tied to exploration-based story interactions."
+      }
+    ]
+  },
+  {
+    "name": "Old-School Photograph\\*",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until used",
+        "reason": "Occasionally requested in NPC dialogue quests; otherwise junk."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Occasionally appears in side-story segments; used for narrative dialogue triggers."
+      }
+    ]
+  },
+  {
+    "name": "Olives",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Scrappy milestones)",
+        "reason": "Same as Lemon; only temporarily useful for Scrappy."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Same role as Lemon; no long-term utility."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Same role as Lemon; no long-term crafting use."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until Scrappy milestone then Sell",
+        "reason": "Forage resource with temporary value."
+      }
+    ]
+  },
+  {
+    "name": "Olives (Quest Variant)",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Nature item only tied to progression milestones."
+      }
+    ]
+  },
+  {
+    "name": "Optical Lens",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Integrated into targeting systems or scanner gear; do not sell unless surplus."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Required for targeting modules, optics-based utilities, and scanner assemblies."
+      }
+    ]
+  },
+  {
+    "name": "Painted Box",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Trinket; safe to sell, no known secondary use."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Decorative junk; no known gameplay function."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Artistic/narrative item; no mechanical value."
+      }
+    ]
+  },
+  {
+    "name": "Personal Letter Fragment\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep until used",
+        "reason": "Rare flavor collectible; only function is narrative progression in specific tasks."
+      }
+    ]
+  },
+  {
+    "name": "Plant Oil",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Used as a lubricant/binding agent in mechanical and utility crafting."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in preparation of organic solvent blends and certain bio-related crafts."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Used in natural-environment crafting, lubricants, and organic-based utility tools."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used as lubricant in mechanical movement assemblies or improvised mechanical gear."
+      }
+    ]
+  },
+  {
+    "name": "Plastic Bottle",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Low-tier salvage; provides tiny amounts of Plastic Parts."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Minor salvage value; not used in crafting or quests."
+      }
+    ]
+  },
+  {
+    "name": "Plastic Parts",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gear Bench and multiple station upgrades; widely used in gear and consumable crafting. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required across crafting, utility setups, and early workstation upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Plastic Scraps",
+    "sources": [
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Refine",
+        "reason": "Converts into Plastic Parts; helps generate crafting raw materials."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Refine",
+        "reason": "Converts into Plastic Parts; widely needed for crafting and base upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Playing Cards",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "High-value trinket; purely economic item."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "High-value trinket; sell-only."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Ambient lore; intended only for loot value."
+      }
+    ]
+  },
+  {
+    "name": "Poster of Natural Wonders",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Wall-art trinket; money-only."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Wall-art trinket; coin-only object."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "World-building collectible; sell for coin."
+      }
+    ]
+  },
+  {
+    "name": "Pottery",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Home-decor trinket; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Decorative item; no crafting interaction."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Decorative-world item; no gameplay purpose."
+      }
+    ]
+  },
+  {
+    "name": "Power Cable",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Gear Bench level 2 and Refiner/utility-related projects. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Used in Gear Bench and energy-weapon crafting/maintenance tasks."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Used in Gear Bench and Utility Station upgrade chains; essential wiring."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Needed for Gear Bench and Utility Station upgrades; core industrial connector."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Common requirement for utility-station upgrades and electronic tool assembly."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Required for multiple station upgrades and for assembling powered utilities."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Essential wiring for construction of powered frameworks and stations."
+      }
+    ]
+  },
+  {
+    "name": "Precision Gearset",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Higher-tier mechanical drop; occasionally tied to superior weapons/utility projects."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Required for fine mechanical tools and advanced gear mechanisms."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for fine mechanical weapon parts and high-precision mechanisms."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Required for fine mechanical adjustments in mobility gear and movement modules."
+      }
+    ]
+  },
+  {
+    "name": "Pressurized Canister",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Used in several explosive crafting patterns involving pressure-triggered devices."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Used in certain project builds and special equipment requiring pressurized components."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Used in explosives and some industrial project builds."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Acts as a Refiner input for certain explosive/industrial conversions."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used in explosive payloads involving gas, pressure, or concussive discharge."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used for gas-based projectile systems or concussive weapon components."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in pressure-bearing structures, explosive housings, or stabilizing frameworks."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Used in pneumatic boosters or pressure-driven movement utilities."
+      }
+    ]
+  },
+  {
+    "name": "Processors",
+    "sources": [
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Recycle or Sell",
+        "reason": "Salvaged electronics; no upgrade or crafting dependency."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Sell",
+        "reason": "Salvaged electronics; not tied to any upgrade tree."
+      }
+    ]
+  },
+  {
+    "name": "Reactive Compound",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Component in explosive, chemical, and hybrid crafting; important for late-game formulas."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Conversion reagent supporting multi-material explosive and chemical synthesis."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Essential reagent for high-damage explosive crafts and specialized ordnance."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Ingredient for explosive projectiles and hybrid weapon ammunition."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Used in hybrid chem-electric power modules requiring reactive charge behavior."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "A chemical stabilizer sometimes required for advanced bonding processes."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in hazard-oriented chemical mixtures and hybrid bio-chemical utilities."
+      }
+    ]
+  },
+  {
+    "name": "Red Coral Jewelry",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Valuable trinket; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Valuable trinket; not used in quests or crafting."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "World-building trinket; no quest or crafting use."
+      }
+    ]
+  },
+  {
+    "name": "Refined Solvent",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Used in chemical purification processes for crafting or medical projects."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Processing reagent used in crafting advanced chemical or bio-tech outputs."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Chemical processing agent for cleaning or preparing utility components."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Used to clean, prep, or refurbish electrical components during crafting."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Required for preparing, cleaning, or refurbishing structural components before assembly."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used to neutralize contaminants or process organic samples."
+      }
+    ]
+  },
+  {
+    "name": "Reinforced Frame Piece",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Potentially used in weapon frame or armor reinforcement crafting."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used in structural reinforcement of heavy utilities and gear frames."
+      }
+    ]
+  },
+  {
+    "name": "Reinforced Joint",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Structural component associated with heavy gear or mechanical assemblies."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Structural part used in strong-frame explosive assemblies or kinetic delivery systems."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Supports reinforced barrels, heavy stock assemblies, and stabilizers."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Supports advanced framework builds and heavy-duty station upgrades."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Supports reinforced movement assemblies like exo-support or heavy-frame limbs."
+      }
+    ]
+  },
+  {
+    "name": "Resin",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Junk material; safe-to-sell category, no special recipes."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Sell or Recycle",
+        "reason": "Basic natural scrap; converts to Plastic Parts if recycled; no direct upgrade usage."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Recycle",
+        "reason": "Converts into Plastic Parts; feedstock only, no high-tier recipes."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Recycle or Refine",
+        "reason": "Converts to Plastic Parts; not used directly in structural recipes."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle or Refine",
+        "reason": "Converts into Plastic Parts; rarely used directly."
+      }
+    ]
+  },
+  {
+    "name": "Resin Figurine\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Collectible figurine reported by players; acts only as a sellable."
+      }
+    ]
+  },
+  {
+    "name": "Rocketeer Driver (Intact)",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Used in certain weapon frame assemblies; intact versions are valuable."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used for building or upgrading launcher-style weapons; intact versions are valuable."
+      }
+    ]
+  },
+  {
+    "name": "Rollbot Part",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gear Bench level 3 upgrade. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required in Gear Bench level 3 upgrade; part of weapon/armor progression."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Needed for Gear Bench level 3 and occasionally weapon-frame crafting."
+      }
+    ]
+  },
+  {
+    "name": "Roots",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Scrappy milestones)",
+        "reason": "Nature resource; sell after Scrappy milestone is complete."
+      },
+      {
+        "category": "Consumables / Food / Temporary-Buff Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Nature item with limited early-game use."
+      },
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Another nature ingredient tied to Scrappy upgrades."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until Scrappy milestone then Sell",
+        "reason": "Early progression item tied to environmental foraging."
+      }
+    ]
+  },
+  {
+    "name": "Roots (Quest Variant)",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy milestone, then Sell",
+        "reason": "Early progression requirement; otherwise junk."
+      }
+    ]
+  },
+  {
+    "name": "Rosary",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Religious trinket; no quest or upgrade usage once picked up."
+      }
+    ]
+  },
+  {
+    "name": "Rubber Duck",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after related quest)",
+        "reason": "Needed once for a quest; safe to sell afterward."
+      },
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep until its quest is completed, then Sell",
+        "reason": "Quest-limited utility/trinket — no further use once quest ends."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Keep until its quest, then Sell",
+        "reason": "Required for a specific quest; pure junk afterward."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Used in a specific side-quest; becomes junk immediately after completion."
+      }
+    ]
+  },
+  {
+    "name": "Rubber Parts",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used in Gunsmith and Gear Bench level 1 upgrades and various gear recipes. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Needed for early bench upgrades and mechanical assembly tasks."
+      }
+    ]
+  },
+  {
+    "name": "Rubber Scraps",
+    "sources": [
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Refine",
+        "reason": "Converts into Rubber Parts; used to supply early-stage upgrades."
+      },
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Refine",
+        "reason": "Converts into Rubber Parts; used early in Gear Bench and Gunsmith upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Rust-Flaked Gearpiece",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Broken gear; not used in Gunsmith or mechanical crafting."
+      }
+    ]
+  },
+  {
+    "name": "Rusted Gear",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Needed for Gunsmith level 3 and sometimes other late upgrades; painful if recycled early. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Needed for Gunsmith level 3; rare mechanical scrap with upgrade purpose."
+      }
+    ]
+  },
+  {
+    "name": "Rusted Shut Medical Kit",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Medical Lab level 3; rare, do not recycle. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Required for Medical Lab level 3; rare, high-value medical component."
+      }
+    ]
+  },
+  {
+    "name": "Rusted Tools",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 2 upgrade. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 2 upgrade; do not recycle early."
+      }
+    ]
+  },
+  {
+    "name": "Rusty Metal Lump",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Converts into Metal Parts; unneeded beyond refinement."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Breaks down into Metal Parts; not used directly anywhere."
+      }
+    ]
+  },
+  {
+    "name": "Scorched Rubber Strip",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Yields minimal Rubber Parts; has no crafting purpose."
+      }
+    ]
+  },
+  {
+    "name": "Scrap Bundle (Quest Item)\\*",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest resolves",
+        "reason": "Some quests use generic “Scrap Bundle” placeholders; discard after mission completes."
+      }
+    ]
+  },
+  {
+    "name": "Scrap Wire",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Produces a small number of basic components; not used directly."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Basic salvage material with no direct recipe usage."
+      }
+    ]
+  },
+  {
+    "name": "Sensor Array Fragment",
+    "sources": [
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Partial detection module used in building advanced scanner systems."
+      }
+    ]
+  },
+  {
+    "name": "Sensors",
+    "sources": [
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Part of targeting/utility gear; appears in expedition/project requirements."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Needed for advanced utility gear, scanning projects, and multiple expedition tasks."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Integrated in scanning, detection, and situational-awareness armor modules."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Included in expedition/utility keep-list; used for sensor and detection equipment."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Core component for scanners, detection gear, and utility-station upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Shattered Glass",
+    "sources": [
+      {
+        "category": "Scavenging / Scrap Economy / Common Loot Materials",
+        "action": "Recycle",
+        "reason": "Produces insignificant material quantities; no crafting purpose."
+      },
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Pure junk; yields minimal salvage; never appears in crafting or upgrades."
+      }
+    ]
+  },
+  {
+    "name": "Silver Teaspoon Set",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Valuable household trinket; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "High-value metal trinket; sell-only."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Narrative item symbolizing pre-ARC life; only useful to sell."
+      }
+    ]
+  },
+  {
+    "name": "Soot-Covered Coil",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Non-functional industrial component; appears only as trash loot."
+      }
+    ]
+  },
+  {
+    "name": "Splintered Plank",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Non-functional environmental scrap; no system usage."
+      }
+    ]
+  },
+  {
+    "name": "Splintered Tool Handle",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Broken tool part; never used in construction recipes."
+      }
+    ]
+  },
+  {
+    "name": "Spore Cluster",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Bio-material used in certain biotech crafting or experimental medical items."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in biological hazard crafting or experimental biotech items."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Appears in certain environmental-biological crafting interactions."
+      }
+    ]
+  },
+  {
+    "name": "Stabilized Metal Slug",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Appears in ballistic crafting references; used for high-tier ammunition or modules."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used in kinetic ammo crafting or certain high-tier projectile utilities."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Component for advanced ammunition or heavy projectile crafting."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Appears in heavy-kinetic movement or recoil dampening systems."
+      }
+    ]
+  },
+  {
+    "name": "Stabilizer Compound",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Used to craft higher-tier explosives that need controlled detonation timing."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "High-tier chemical used in specialized project crafting (stabilized charges, calibrated devices)."
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Used for high-tier medical devices requiring chemical balance control."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "Used in chemical balancing/refining steps for advanced formulas."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used for advanced explosive crafting where blast control is required."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Ensures controlled detonation in advanced explosive weapons."
+      },
+      {
+        "category": "Energy Systems / Power Distribution Components",
+        "action": "Keep",
+        "reason": "Ensures stable output in volatile energy systems and crafted power devices."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in structural reinforcement where vibration or shock absorption is needed."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Required when crafting controlled-response hazmat kits or stabilized chemicals."
+      }
+    ]
+  },
+  {
+    "name": "Statuette",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Generic valuable trinket; coin-only."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Valuable art object; purpose is resale only."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Decorative collectible; purely for coin."
+      }
+    ]
+  },
+  {
+    "name": "Sterile Gauze",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Used for crafting healing materials and mid-tier medical items."
+      }
+    ]
+  },
+  {
+    "name": "Structural Bracket",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Mentioned in some weapon-frame crafting guides; safe to keep until confirmed unnecessary."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Used for framework enhancements in utility gear and mechanical tools."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in heavy weapon assemblies and structural weapon-frame reinforcement."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used to reinforce frames, heavy equipment, and construction modules."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Necessary for attaching mobility systems or reinforcing moving parts."
+      }
+    ]
+  },
+  {
+    "name": "Surveyor Notes",
+    "sources": [
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep until used",
+        "reason": "Occasionally needed for exploration or lore missions tied to map discovery."
+      }
+    ]
+  },
+  {
+    "name": "Surveyor Notes / Expedition Logs\\*",
+    "sources": [
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep",
+        "reason": "Required for lore or discovery missions; safe to sell afterward."
+      }
+    ]
+  },
+  {
+    "name": "Surveyor Notes\\*",
+    "sources": [
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Keep",
+        "reason": "Used in some lore-collection tasks; can be sold afterward."
+      }
+    ]
+  },
+  {
+    "name": "Surveyor Vault",
+    "sources": [
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Used in late-game refiner upgrades and expedition / project requirements."
+      },
+      {
+        "category": "Armor / Gear Components",
+        "action": "Keep",
+        "reason": "Required for late-game Refiner upgrades; tied to advanced armor/gear projects."
+      },
+      {
+        "category": "Electronics / Utility Station Components",
+        "action": "Keep",
+        "reason": "Required for Refiner level 3; used in advanced utility project tech."
+      },
+      {
+        "category": "Industrial / Mechanical Scrap & Components",
+        "action": "Keep",
+        "reason": "Late-game Refiner upgrade component; industrial-grade internal mechanism."
+      },
+      {
+        "category": "Refining / Conversion / Processing Inputs",
+        "action": "Keep",
+        "reason": "High-value Refiner input; used in top-tier processing or upgrade unlocks."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Required for high-tier Refiner upgrades; used in advanced terrain/expedition data processing."
+      }
+    ]
+  },
+  {
+    "name": "Synthesized Fuel",
+    "sources": [
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Needed for Explosives Station progression and some crafted explosives."
+      },
+      {
+        "category": "Project / Expedition / High-Tier Utility Items",
+        "action": "Keep",
+        "reason": "Required for special-explosive project recipes and Explosives Station progression."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Required for high-heat incendiary devices and flame-based explosive items."
+      }
+    ]
+  },
+  {
+    "name": "Syringe",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Combines with Antiseptic for higher-tier healing kits; rare and valuable."
+      }
+    ]
+  },
+  {
+    "name": "Tick Pod",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Used for Medical Lab level 2 upgrade and some med-tech recipes. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Explosives / Special use materials",
+        "action": "Keep",
+        "reason": "Used in Medical Lab upgrades and certain explosive/biological utility crafts."
+      },
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Needed for Medical Lab level 2 upgrades and biological crafting recipes."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Used in bio-lab crafting and biological hazard projects."
+      }
+    ]
+  },
+  {
+    "name": "Tissue Sample (Contaminated)",
+    "sources": [
+      {
+        "category": "Medical / Bio-Tech / Healing-Station Components",
+        "action": "Keep",
+        "reason": "Used in specialized biotech upgrades and certain quest-related research steps."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Required in biotech experiments and hazard-analysis crafting."
+      }
+    ]
+  },
+  {
+    "name": "Titanium Scraps",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "High-value metal scrap occasionally required in reinforced gear crafting."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Appears in reinforced explosive casings and armor-piercing consumables."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Used in reinforced weapon frames and armor-piercing ammunition."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "High-grade construction metal used for reinforced frames and advanced modules."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "High-grade structural metal used in advanced movement frames."
+      }
+    ]
+  },
+  {
+    "name": "Toaster",
+    "sources": [
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep (or Sell after use)",
+        "reason": "Used in early-game station upgrade; can be sold once upgrade is done."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until used, then Sell extras",
+        "reason": "Needed for an early upgrade but also appears in occasional task requests."
+      }
+    ]
+  },
+  {
+    "name": "Torn Book",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Junk paper item; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Junk paper item; not used in any recipes or quests."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Narrative-flavor item; safe to sell once found."
+      }
+    ]
+  },
+  {
+    "name": "Torn Wiring Loom",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Damaged wiring harness; yields minimal Electrical Components."
+      }
+    ]
+  },
+  {
+    "name": "Toxic Fungus Scraps",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Biohazard material required for specific biotech or med-tech experiments."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Rare biohazard material used in med-tech or contamination projects."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Used for contaminated-environment tasks and bio-environmental equipment."
+      }
+    ]
+  },
+  {
+    "name": "Tree Sap",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Occasionally used as a binding agent in certain mid-tier crafting recipes."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Sometimes used in natural crafting tasks or environmental adhesives."
+      }
+    ]
+  },
+  {
+    "name": "Twisted Metal Brace",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Industrial scrap; yields low-grade Metal Parts."
+      }
+    ]
+  },
+  {
+    "name": "Vase",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Decorative trinket; safe to sell."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Decorative trinket; no utility."
+      },
+      {
+        "category": "Story / Lore / Collectible Items",
+        "action": "Sell",
+        "reason": "Household decorative object; narrative-only."
+      }
+    ]
+  },
+  {
+    "name": "Vase (Quest Variant)",
+    "sources": [
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Keep until quest, then Sell",
+        "reason": "Some quests may temporarily reference household items; afterward worthless."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until quest, then Sell",
+        "reason": "Certain quests reference household items; after the quest it becomes normal junk."
+      }
+    ]
+  },
+  {
+    "name": "Very Comfortable Pillow",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell (after Scrappy 5)",
+        "reason": "Utility/comfort item used only for Scrappy; junk after level 5."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep until Scrappy level 5, then Sell",
+        "reason": "Comfort item required for a Scrappy milestone; junk afterwards."
+      }
+    ]
+  },
+  {
+    "name": "Vibration Damper",
+    "sources": [
+      {
+        "category": "Miscellaneous / Rare Drops / Unclassified Materials",
+        "action": "Keep",
+        "reason": "Component for mechanical stability in weapon frames or utility devices."
+      },
+      {
+        "category": "Ammunition / Combat Consumables / Throwables",
+        "action": "Keep",
+        "reason": "Used for stabilizing high-power projectile devices or preventing misfires."
+      },
+      {
+        "category": "Tools / Utility Gear / Field Equipment Components",
+        "action": "Keep",
+        "reason": "Helps stabilize mechanical tools and high-power utility devices."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Reduces recoil or stabilizes mechanical weapon components."
+      },
+      {
+        "category": "Structural / Construction / Reinforcement Materials",
+        "action": "Keep",
+        "reason": "Used in stabilizing structures or reinforced mechanical assemblies."
+      },
+      {
+        "category": "Vehicles / Mobility / Movement-Enhancement Components",
+        "action": "Keep",
+        "reason": "Reduces vibration in movement systems and stabilizes kinetic assemblies."
+      }
+    ]
+  },
+  {
+    "name": "Volcanic Rock",
+    "sources": [
+      {
+        "category": "Safe to Sell / Junk / Scrap / Trinket Items",
+        "action": "Sell",
+        "reason": "Low-value collectible rock; no other use."
+      },
+      {
+        "category": "Household / Trinkets / Valuables (Money Items)",
+        "action": "Sell",
+        "reason": "Low-value collectible; no recipes or upgrade ties."
+      }
+    ]
+  },
+  {
+    "name": "Warped Circuit Trace",
+    "sources": [
+      {
+        "category": "Miscellaneous / Uncategorized / Edge-Case Items",
+        "action": "Recycle",
+        "reason": "Unusable electronic debris; provides minimal salvage."
+      }
+    ]
+  },
+  {
+    "name": "Wasp Driver",
+    "sources": [
+      {
+        "category": "Core Craft / Upgrade / Project Materials",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 2; also appears in some weapon-related tasks. ([Deltia's Gaming](https://deltiasgaming.com/arc-raiders-how-to-upgrade-all-workshop-stations/\"Arc Raiders: How To Upgrade All Workshop Stations - Deltia's Gaming\"))"
+      },
+      {
+        "category": "Weapons / Weapon Components / Combat-Crafting Items",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 2 upgrade and linked to crafting weapon components."
+      },
+      {
+        "category": "Weapons / Weapon Frames / Attachments / Combat Systems",
+        "action": "Keep",
+        "reason": "Required for Gunsmith level 2; also part of weapon-component crafting."
+      }
+    ]
+  },
+  {
+    "name": "Water Pump",
+    "sources": [
+      {
+        "category": "Quest / Mission / Utility Items",
+        "action": "Keep",
+        "reason": "Often required in certain quests or utility-station tasks."
+      },
+      {
+        "category": "Quest-Specific / Mission-Critical Items",
+        "action": "Keep",
+        "reason": "Sometimes appears in mission steps or utility-related tasks; can be required again later."
+      }
+    ]
+  },
+  {
+    "name": "Wild Herb Bundle",
+    "sources": [
+      {
+        "category": "Nature / Environment / Foraging Resources",
+        "action": "Keep",
+        "reason": "Component for healing mixtures or chemical refinement."
+      },
+      {
+        "category": "Hazard / Contamination / Bio-Environmental Materials",
+        "action": "Keep",
+        "reason": "Useful for natural chemical mixtures or environmental-response items."
+      },
+      {
+        "category": "Environmental / World-Interaction / Terrain-Use Items",
+        "action": "Keep",
+        "reason": "Used for natural remedies, basic field mixtures, and some environmental tasks."
+      }
+    ]
+  }
+]
