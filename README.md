@@ -1,6 +1,6 @@
 # Arc Raiders Item Helper (ARIH)
 
-This repository serves as a hosting environment for the application source code.
+This repository serves as a hosting environment [Arc Raiders Item Helper](https://gitsoft.github.io/arc-raiders-item-helper).
 
 ## Contribution Policy
 
